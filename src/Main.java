@@ -13,8 +13,20 @@ public class Main{
         num2 = scanner.nextInt();
         System.out.println("Digite '/' para dividir '*'para multiplicar '+' para somar e - para subtrair");
         sinal = scanner.next();
-        if(sinal == "-");
+        if(sinal.equals("-")){
         resultado = num1 - num2;
-        System.out.println("O resultado da subtração do número "+num1+ " - "+num2+" é: "+resultado+" .");
+        System.out.println("O resultado da subtração do número "+num1+ " - "+num2+" é : "+resultado+" .");
+        } else if(sinal.equals("/")){
+            resultado = num1 / num2;
+            System.out.println("O resultado da divisão do númerp "+num1+" / "+num2+" é: "+resultado+" .");
+        } else if(sinal.equals("*")){
+            resultado = num1 *num2;
+            System.out.println("O resultado da multiplicação do número "+num1+" * "+num2+" é: "+resultado+" .");
+
+        }else if(sinal.equals("+")) {
+            resultado = num1 + num2;
+            System.out.println("O resultado da soma do número " + num1 + " + " + num2 + " é: " + resultado + " .");
         }
-    }
+
+        }
+        }
